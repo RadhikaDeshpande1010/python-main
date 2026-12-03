@@ -192,12 +192,6 @@ To report an error or suggest an improvement, please [open an issue](https://git
 
 ---
 
-## License
-
-This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
 ## Author
 
 **Radhika Deshpande**
